@@ -585,8 +585,18 @@ def rendu_html(d, donnees, cfg, demo=False):
     h.append("</section>")
 
     h.append("<footer>RD Radar · fait avec soin par RD Analyse<br>Infos rassemblées automatiquement, ce n'est pas un conseil financier.<br>"
-             "<details><summary>Sources de cette mise à jour</summary>" + e(" · ".join(donnees.get("statut", []))) + "</details></footer></div></body></html>")
+             + sources_html(donnees) + "</footer></div></body></html>")
     return "".join(h)
+
+
+def sources_html(donnees):
+    src = donnees.get("sources") or {}
+    if not src:
+        return ""
+    icone = {"ok": "✓", "veille": "↺", "absent": "·"}
+    morceaux = [f"{icone[v]} {e(k)}" for k, v in src.items()]
+    note = "<br>↺ = source indisponible cette nuit, ce sont les données de la veille." if "veille" in src.values() else ""
+    return "<div style='margin-top:10px'>Sources : " + " &nbsp; ".join(morceaux) + note + "</div>"
 
 
 PAGE_ATTENTE = (f"<!DOCTYPE html><html lang='fr'><head><meta charset='utf-8'><title>RD Radar</title>{POLICE}<style>{CSS}</style></head>"
@@ -595,7 +605,11 @@ PAGE_ATTENTE = (f"<!DOCTYPE html><html lang='fr'><head><meta charset='utf-8'><ti
                 "<script>fetch('/actualiser',{method:'POST'}).then(()=>location.reload())</script></body></html>")
 
 
+CACHE = ICI / "donnees" / "derniere-collecte.json"
+
+
 def collecter(cfg):
+    """Collecte toutes les sources. Si une source tombe, on garde ses données de la veille."""
     statut = []
     tokens, metas = src_dexscreener(cfg, statut)
     news = src_rss(cfg["flux_news"], statut, "News")
@@ -610,17 +624,71 @@ def collecter(cfg):
         "reseaux_sociaux": social[:30],
         "reddit": src_reddit(cfg.get("reddit", []), statut),
     }
+    noms = {"memecoins_solana": "Memecoins (DexScreener)", "narratifs": "Thèmes (DexScreener)",
+            "pools_tendance_geckoterminal": "GeckoTerminal", "news": "News", "reddit": "Reddit",
+            "reseaux_sociaux": "Réseaux sociaux"}
+    ancien = {}
+    if CACHE.exists():
+        try:
+            ancien = json.loads(CACHE.read_text(encoding="utf-8"))
+        except Exception:
+            ancien = {}
+    sources = {}
+    for cle, nom in noms.items():
+        if donnees[cle]:
+            sources[nom] = "ok"
+        elif ancien.get(cle):
+            donnees[cle] = ancien[cle]
+            sources[nom] = "veille"
+            statut.append(f"{nom} : rien reçu, données de la veille conservées")
+        elif cle != "reseaux_sociaux" or cfg.get("flux_reseaux_sociaux") and any(f.get("url") for f in cfg["flux_reseaux_sociaux"]):
+            sources[nom] = "absent"
+    m, am = donnees["marche"], ancien.get("marche", {})
+    for cle, nom in [("prix", "Prix (CoinGecko)"), ("fear_greed", "Humeur du marché"), ("trending", "Tendances CoinGecko")]:
+        if m.get(cle):
+            sources[nom] = "ok"
+        elif am.get(cle):
+            m[cle] = am[cle]
+            sources[nom] = "veille"
+            statut.append(f"{nom} : données de la veille conservées")
+        else:
+            sources[nom] = "absent"
+    donnees["sources"] = sources
     donnees["statut"] = statut
+    # on ne remplace le cache que par des données utiles
+    if sum(v == "ok" for v in sources.values()) >= 2:
+        CACHE.parent.mkdir(exist_ok=True)
+        CACHE.write_text(json.dumps({k: v for k, v in donnees.items() if k not in ("statut", "sources")},
+                                    ensure_ascii=False, indent=1), encoding="utf-8")
     return donnees
+
+
+def nettoyer_redaction(d, donnees):
+    """Garde-fous sur le texte écrit par l'IA : liens et tokens doivent venir des données."""
+    liens = {n["lien"] for n in donnees.get("news", [])} | {p["lien"] for p in donnees.get("reddit", [])} \
+        | {p["lien"] for p in donnees.get("reseaux_sociaux", [])}
+    d["top_news"] = [n for n in d.get("top_news", []) if n.get("lien") in liens][:7]
+    symboles = {t["symbole"] for t in donnees.get("memecoins_solana", [])}
+    d["memecoins_a_surveiller"] = [t for t in d.get("memecoins_a_surveiller", []) if t.get("symbole", "").lstrip("$") in symboles]
+    for t in d["memecoins_a_surveiller"]:
+        t["symbole"] = t["symbole"].lstrip("$")
+    d["idees_scripts"] = [{k: str(sc.get(k, "")) for k in ("titre", "format", "hook", "script", "texte_ecran", "caption", "cta")}
+                          for sc in d.get("idees_scripts", [])[:5] if sc.get("hook")]
+    d["accroche_du_jour"] = d.get("accroche_du_jour") or "Ta veille du jour est prête."
+    d["resume_marche"] = d.get("resume_marche") or ""
+    d["alertes"] = d.get("alertes", [])[:4]
+    return d
 
 
 def rediger(donnees, cfg):
     statut = donnees["statut"]
     if cle_claude(cfg):
         try:
-            d = rediger_claude(donnees, cfg)
-            statut.append("Rédaction : Claude")
-            return d
+            d = nettoyer_redaction(rediger_claude(donnees, cfg), donnees)
+            if d["idees_scripts"]:
+                statut.append("Rédaction : Claude")
+                return d
+            statut.append("Rédaction Claude : réponse vide, modèle simple utilisé")
         except Exception as ex:
             statut.append(f"Rédaction Claude : échec ({ex}), modèle simple utilisé")
     statut.append("Rédaction : modèle simple")
@@ -633,6 +701,8 @@ def mise_a_jour(cfg):
     MAINTENANT = dt.datetime.now(dt.timezone.utc)
     donnees = collecter(cfg)
     d = rediger(donnees, cfg)
+    for ligne in donnees["statut"]:
+        print("  ·", ligne)
     sortie = ICI / "sortie"
     sortie.mkdir(exist_ok=True)
     page = rendu_html(d, donnees, cfg)

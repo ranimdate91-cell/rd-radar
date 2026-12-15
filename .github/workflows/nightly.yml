@@ -3,20 +3,15 @@ on:
   schedule:
     - cron: "0 5 * * *"   # 05:00 UTC = 6h au Maroc. GitHub peut décaler de quelques minutes.
   workflow_dispatch: {}   # bouton "Run workflow" pour lancer une mise à jour à la main
-permissions:
-  contents: read
-  pages: write
-  id-token: write
 concurrency:
-  group: pages
+  group: rd-radar
   cancel-in-progress: false
 jobs:
-  radar:
+  preparer:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
+    permissions:
+      contents: write   # pour garder les données de la veille dans le dépôt
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,9 +23,24 @@ jobs:
         env:
           TZ: Africa/Casablanca
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      - uses: actions/configure-pages@v5
+      - name: Garder les données (secours si une source tombe demain)
+        run: |
+          git config user.name "RD Radar"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add donnees/
+          git diff --cached --quiet || (git commit -m "Veille du $(date +%F)" && git push)
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+  publier:
+    needs: preparer
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
       - id: deploiement
         uses: actions/deploy-pages@v4
