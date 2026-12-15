@@ -78,6 +78,13 @@ def usd(x):
     return f"${x:.8f}".rstrip("0")
 
 
+def prix(x):
+    x = num(x)
+    if x >= 1000:
+        return "$" + f"{x:,.0f}".replace(",", " ")
+    return usd(x)
+
+
 def pct(x):
     x = num(x)
     return f"{'+' if x >= 0 else ''}{x:.0f}%"
@@ -145,6 +152,23 @@ def src_dexscreener(cfg, statut):
     return tokens[:f["max_tokens"]], metas
 
 
+def src_cto(cfg, statut):
+    """Tokens repris par leur communauté (CTO) : souvent un signal fort sur les memecoins."""
+    try:
+        data = get("https://api.dexscreener.com/community-takeovers/latest/v1") or []
+    except Exception as e:
+        statut.append(f"DexScreener CTO : échec ({e})")
+        return []
+    out = []
+    for t in data:
+        if t.get("chainId") != cfg["chaine"]:
+            continue
+        out.append({"adresse": t.get("tokenAddress"), "lien": t.get("url"),
+                    "description": _nettoie(t.get("description"), 200), "date": t.get("claimDate")})
+    statut.append(f"DexScreener CTO : {len(out)} reprises communautaires")
+    return out[:10]
+
+
 def src_geckoterminal(cfg, statut):
     try:
         d = get(f"https://api.geckoterminal.com/api/v2/networks/{cfg['chaine']}/trending_pools",
@@ -183,7 +207,8 @@ def src_marche(statut):
         statut.append(f"CoinGecko trending : échec ({e})")
     try:
         fg = get("https://api.alternative.me/fng/")["data"][0]
-        m["fear_greed"] = {"valeur": int(fg["value"]), "label": fg["value_classification"]}
+        fr = {"Extreme Fear": "Peur extrême", "Fear": "Peur", "Neutral": "Neutre", "Greed": "Avidité", "Extreme Greed": "Avidité extrême"}
+        m["fear_greed"] = {"valeur": int(fg["value"]), "label": fr.get(fg["value_classification"], fg["value_classification"])}
     except Exception as e:
         statut.append(f"Fear & Greed : échec ({e})")
     statut.append("Marché : " + ", ".join(k for k in m) if m else "Marché : rien")
@@ -263,8 +288,9 @@ def src_reddit(subs, statut):
 def score_news(news, mots):
     for n in news:
         t = (n["titre"] + " " + n["resume"]).lower()
-        n["mots_cles"] = [m for m in mots if m in t]
-    news.sort(key=lambda n: (len(n["mots_cles"]), n["date"] or ""), reverse=True)
+        n["mots_cles"] = [m for m in mots if re.search(r"(?<![a-z])" + re.escape(m), t)]
+        n["crypto"] = bool(re.search(r"crypto|bitcoin|btc|ethereum|solana|token|defi|exchange|wallet|binance|coinbase|usdt|tether|stablecoin|memecoin|blockchain|nft|dex", t))
+    news.sort(key=lambda n: (n["crypto"], len(n["mots_cles"]), n["date"] or ""), reverse=True)
     # dédoublonnage grossier sur les 6 premiers mots du titre
     vus, out = set(), []
     for n in news:
@@ -353,9 +379,17 @@ def rediger_modele(donnees, cfg):
     for k, lab in [("bitcoin", "BTC"), ("ethereum", "ETH"), ("solana", "SOL")]:
         p = (m.get("prix") or {}).get(k)
         if p:
-            resume.append(f"{lab} {usd(p['usd'])} ({pct(p['var_24h'])})")
+            resume.append(f"{lab} {prix(p['usd'])} ({pct(p['var_24h'])})")
+    vars_ = [num(p.get("var_24h")) for p in (m.get("prix") or {}).values()]
+    ton = ""
+    if vars_:
+        moy = sum(vars_) / len(vars_)
+        ton = ("Journée rouge sur le marché" if moy < -2 else "Belle journée verte" if moy > 2 else "Marché plutôt calme") + " : " + ", ".join(resume) + "."
     if fg:
-        resume.append(f"Fear & Greed : {fg['valeur']} ({fg['label']})")
+        ton += f" L'humeur du marché est à « {fg['label']} » ({fg['valeur']}/100)"
+        ton += ", souvent un moment où les memecoins sont très volatils." if fg["valeur"] < 25 or fg["valeur"] > 75 else "."
+    if donnees.get("narratifs"):
+        ton += " Thèmes du moment : " + ", ".join(t["nom"] for t in donnees["narratifs"][:3]) + "."
     scripts = []
     if top:
         scripts.append({
@@ -388,7 +422,7 @@ def rediger_modele(donnees, cfg):
     })
     return {
         "accroche_du_jour": f"Cette nuit, {len(tokens)} memecoins Solana ont bien bougé et {len(news)} news sont tombées. Voici l'essentiel.",
-        "resume_marche": " · ".join(resume) or "Données marché indisponibles.",
+        "resume_marche": ton.strip() or "Les données du marché ne sont pas disponibles pour l'instant.",
         "top_news": [{"titre": n["titre"], "pourquoi_ca_compte": n["resume"][:160], "source": n["source"], "lien": n["lien"]} for n in news[:7]],
         "memecoins_a_surveiller": [{"symbole": t["symbole"],
                                     "constat": f"{pct(t['var_24h'])} en 24h, vol. {usd(t['volume_24h'])}, liq. {usd(t['liquidite'])}, mcap {usd(t['mcap'])}"
@@ -396,7 +430,8 @@ def rediger_modele(donnees, cfg):
                                     "risque": "Token très jeune" if (t.get("age_h") or 999) < 48 else ("Liquidité faible vs mcap" if t["liquidite"] < 0.05 * max(t["mcap"], 1) else "À vérifier : holders, dev wallet")}
                                    for t in tokens[:6]],
         "idees_scripts": scripts,
-        "alertes": [f"{n['titre']} ({n['source']})" for n in news if set(n.get("mots_cles", [])) & {"hack", "exploit", "rug"}][:3],
+        "alertes": [f"{n['titre']} ({n['source']})" for n in news
+                    if n.get("crypto") and set(n.get("mots_cles", [])) & {"hack", "exploit", "rug", "scam", "arnaque", "piratage"}][:3],
     }
 
 
@@ -499,7 +534,7 @@ def rendu_html(d, donnees, cfg, demo=False):
         p = (m.get("prix") or {}).get(k)
         if p:
             c = "up" if num(p["var_24h"]) >= 0 else "down"
-            puces.append(f"<div class='puce'><small>{lab}</small>{usd(p['usd'])} <span class='{c}'>{pct(p['var_24h'])}</span></div>")
+            puces.append(f"<div class='puce'><small>{lab}</small>{prix(p['usd'])} <span class='{c}'>{pct(p['var_24h'])}</span></div>")
     fg = m.get("fear_greed")
     if fg:
         puces.append(f"<div class='puce'><small>Humeur du marché</small>{humeur(fg)} {fg['valeur']}/100 · {e(fg['label'])}</div>")
@@ -575,12 +610,30 @@ def rendu_html(d, donnees, cfg, demo=False):
     h.append("</section>")
 
     # Communauté
-    h.append("<section class='onglet' id='commu'><h2>Ce dont les gens parlent</h2>")
+    h.append("<section class='onglet' id='commu'>")
+    vide = True
+    tend = (m.get("trending") or [])[:10]
+    if tend:
+        vide = False
+        h.append("<h2>Les plus recherchés sur CoinGecko</h2><div class='puces'>")
+        for c in tend:
+            cl = "up" if c["var_24h"] >= 0 else "down"
+            h.append(f"<div class='puce'><small>{e(c['nom'])}</small>{e(c['symbole'])} <span class='{cl}'>{pct(c['var_24h'])}</span></div>")
+        h.append("</div>")
+    cto = donnees.get("cto") or []
+    if cto:
+        vide = False
+        h.append("<h2>Repris par leur communauté (CTO)</h2><p class='doux'>Des tokens abandonnés par leur créateur, relancés par les holders. Souvent un bon sujet, toujours risqué.</p>")
+        for c in cto[:8]:
+            h.append(f"<div class='carte'>{e(c['description']) or 'Pas de description.'}<div class='doux'><a href='{e(c['lien'])}' target='_blank'>Voir sur DexScreener →</a></div></div>")
     social = (donnees.get("reseaux_sociaux") or []) + (donnees.get("reddit") or [])
-    for p in social[:15]:
-        extra = f" · {p['score']} votes" if p.get("score") is not None else ""
-        h.append(f"<div class='carte'><a href='{e(p['lien'])}' target='_blank'>{e(p['titre'])}</a><div class='doux'>{e(p['source'])}{extra}</div></div>")
-    if not social:
+    if social:
+        vide = False
+        h.append("<h2>Sur les réseaux</h2>")
+        for p in social[:15]:
+            extra = f" · {p['score']} votes" if p.get("score") is not None else ""
+            h.append(f"<div class='carte'><a href='{e(p['lien'])}' target='_blank'>{e(p['titre'])}</a><div class='doux'>{e(p['source'])}{extra}</div></div>")
+    if vide:
         h.append("<div class='vide'>Rien pour l'instant.</div>")
     h.append("</section>")
 
@@ -622,9 +675,10 @@ def collecter(cfg):
         "pools_tendance_geckoterminal": src_geckoterminal(cfg, statut),
         "news": score_news(news, cfg["mots_cles_alerte"])[:30],
         "reseaux_sociaux": social[:30],
-        "reddit": src_reddit(cfg.get("reddit", []), statut),
+        "reddit": src_reddit(cfg.get("reddit", []), statut) if cfg.get("reddit") else [],
+        "cto": src_cto(cfg, statut),
     }
-    noms = {"memecoins_solana": "Memecoins (DexScreener)", "narratifs": "Thèmes (DexScreener)",
+    noms = {"cto": "Reprises communautaires (CTO)", "memecoins_solana": "Memecoins (DexScreener)", "narratifs": "Thèmes (DexScreener)",
             "pools_tendance_geckoterminal": "GeckoTerminal", "news": "News", "reddit": "Reddit",
             "reseaux_sociaux": "Réseaux sociaux"}
     ancien = {}
@@ -641,7 +695,9 @@ def collecter(cfg):
             donnees[cle] = ancien[cle]
             sources[nom] = "veille"
             statut.append(f"{nom} : rien reçu, données de la veille conservées")
-        elif cle != "reseaux_sociaux" or cfg.get("flux_reseaux_sociaux") and any(f.get("url") for f in cfg["flux_reseaux_sociaux"]):
+        elif (cle == "reddit" and not cfg.get("reddit")) or (cle == "reseaux_sociaux" and not any(f.get("url") for f in cfg.get("flux_reseaux_sociaux", []))):
+            continue
+        else:
             sources[nom] = "absent"
     m, am = donnees["marche"], ancien.get("marche", {})
     for cle, nom in [("prix", "Prix (CoinGecko)"), ("fear_greed", "Humeur du marché"), ("trending", "Tendances CoinGecko")]:

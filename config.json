@@ -28,10 +28,6 @@
       "url": "https://www.theblock.co/rss.xml"
     },
     {
-      "nom": "Cointelegraph FR",
-      "url": "https://fr.cointelegraph.com/rss"
-    },
-    {
       "nom": "Journal du Coin",
       "url": "https://journalducoin.com/feed/"
     },
@@ -40,11 +36,7 @@
       "url": "https://cryptoast.fr/feed/"
     }
   ],
-  "reddit": [
-    "solana",
-    "memecoins",
-    "CryptoCurrency"
-  ],
+  "reddit": [],
   "flux_reseaux_sociaux": [
     {
       "_note": "X, TikTok et Instagram n'ont pas d'accès gratuit. Créer des flux RSS (ex. rss.app) pour une liste X, un hashtag TikTok ou des comptes Instagram, puis coller les URL ici.",
@@ -67,6 +59,9 @@
     "etf",
     "hack",
     "exploit",
-    "rug"
+    "rug",
+    "scam",
+    "arnaque",
+    "piratage"
   ]
 }
