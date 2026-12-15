@@ -1,0 +1,20 @@
+{
+ "genere_le": "2026-12-15T05:00:00+00:00",
+ "statut": ["EXEMPLE : données inventées pour montrer le rendu"],
+ "marche": {
+  "prix": {"bitcoin": {"usd": 100000, "var_24h": 1.2}, "ethereum": {"usd": 4000, "var_24h": -0.8}, "solana": {"usd": 200, "var_24h": 3.5}},
+  "fear_greed": {"valeur": 62, "label": "Greed"}
+ },
+ "memecoins_solana": [
+  {"nom": "Exemple Chat", "symbole": "EXCAT", "adresse": "exemple1", "prix": 0.0042, "var_1h": 12, "var_24h": 340, "volume_24h": 4200000, "liquidite": 310000, "mcap": 4200000, "age_h": 19, "dex": "pumpswap", "url": "https://dexscreener.com/solana", "origine": "boost top", "socials": []},
+  {"nom": "Exemple Chien", "symbole": "EXDOG", "adresse": "exemple2", "prix": 0.018, "var_1h": -4, "var_24h": 65, "volume_24h": 2100000, "liquidite": 520000, "mcap": 18000000, "age_h": 210, "dex": "raydium", "url": "https://dexscreener.com/solana", "origine": "boost récent", "socials": []},
+  {"nom": "Exemple IA", "symbole": "EXAI", "adresse": "exemple3", "prix": 0.0009, "var_1h": 30, "var_24h": 900, "volume_24h": 900000, "liquidite": 45000, "mcap": 900000, "age_h": 6, "dex": "pumpswap", "url": "https://dexscreener.com/solana", "origine": "nouveau profil", "socials": []}
+ ],
+ "narratifs": [{"nom": "Exemple : agents IA", "description": "Narratif fictif pour l'aperçu.", "mcap": 250000000, "var_24h": 18, "nb_tokens": 40}],
+ "news": [
+  {"source": "Source exemple", "titre": "EXEMPLE : une grande plateforme annonce un nouveau listing Solana", "lien": "https://example.com/1", "date": null, "resume": "Texte d'exemple pour montrer la mise en page.", "mots_cles": ["solana", "listing"]},
+  {"source": "Source exemple", "titre": "EXEMPLE : un protocole DeFi victime d'un exploit", "lien": "https://example.com/2", "date": null, "resume": "Texte d'exemple.", "mots_cles": ["exploit"]}
+ ],
+ "reseaux_sociaux": [],
+ "reddit": [{"source": "r/solana", "titre": "EXEMPLE : discussion populaire de la nuit", "score": 850, "commentaires": 120, "lien": "https://www.reddit.com/r/solana"}]
+}

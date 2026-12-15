@@ -1,0 +1,36 @@
+name: RD Radar nocturne
+on:
+  schedule:
+    - cron: "0 5 * * *"   # 05:00 UTC = 6h au Maroc. GitHub peut décaler de quelques minutes.
+  workflow_dispatch: {}   # bouton "Run workflow" pour lancer une mise à jour à la main
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Préparer la veille
+        run: python rd_radar.py --une-fois
+        env:
+          TZ: Africa/Casablanca
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploiement
+        uses: actions/deploy-pages@v4

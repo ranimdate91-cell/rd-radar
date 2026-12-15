@@ -1,0 +1,72 @@
+{
+  "nom": "RD Radar",
+  "prenom": "Ayman",
+  "destinataire": "Ayman (@kbl_crypto)",
+  "actualisation_auto_heures": 3,
+  "langue_scripts": "darija marocaine écrite en lettres latines, avec les termes crypto en anglais",
+  "chaine": "solana",
+  "filtres_memecoins": {
+    "liquidite_min_usd": 20000,
+    "volume_24h_min_usd": 100000,
+    "max_tokens": 12
+  },
+  "flux_news": [
+    {
+      "nom": "Cointelegraph",
+      "url": "https://cointelegraph.com/rss"
+    },
+    {
+      "nom": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"
+    },
+    {
+      "nom": "Decrypt",
+      "url": "https://decrypt.co/feed"
+    },
+    {
+      "nom": "The Block",
+      "url": "https://www.theblock.co/rss.xml"
+    },
+    {
+      "nom": "Cointelegraph FR",
+      "url": "https://fr.cointelegraph.com/rss"
+    },
+    {
+      "nom": "Journal du Coin",
+      "url": "https://journalducoin.com/feed/"
+    },
+    {
+      "nom": "Cryptoast",
+      "url": "https://cryptoast.fr/feed/"
+    }
+  ],
+  "reddit": [
+    "solana",
+    "memecoins",
+    "CryptoCurrency"
+  ],
+  "flux_reseaux_sociaux": [
+    {
+      "_note": "X, TikTok et Instagram n'ont pas d'accès gratuit. Créer des flux RSS (ex. rss.app) pour une liste X, un hashtag TikTok ou des comptes Instagram, puis coller les URL ici.",
+      "nom": "Exemple liste X memecoins",
+      "url": ""
+    }
+  ],
+  "mots_cles_alerte": [
+    "solana",
+    "pump.fun",
+    "pumpfun",
+    "memecoin",
+    "meme coin",
+    "axiom",
+    "bonk",
+    "wif",
+    "airdrop",
+    "listing",
+    "binance",
+    "etf",
+    "hack",
+    "exploit",
+    "rug"
+  ]
+}
