@@ -1,18 +1,18 @@
 {
- "genere_le": "2026-12-15T05:56:47.295783+00:00",
+ "genere_le": "2026-12-15T06:08:47.704407+00:00",
  "marche": {
   "prix": {
    "bitcoin": {
-    "usd": 44427,
-    "var_24h": -6.122753119940281
+    "usd": 44302,
+    "var_24h": -6.77622695173811
    },
    "ethereum": {
-    "usd": 1374.87,
-    "var_24h": -6.683249789232028
+    "usd": 1370.84,
+    "var_24h": -7.698566232327971
    },
    "solana": {
-    "usd": 55.06,
-    "var_24h": -4.6447038408704655
+    "usd": 55.01,
+    "var_24h": -5.401000361521906
    }
   },
   "trending": [
@@ -20,61 +20,61 @@
     "nom": "Bitcoin",
     "symbole": "BTC",
     "rang": 1,
-    "var_24h": -6.2073033642160915
+    "var_24h": -6.112418222741825
    },
    {
     "nom": "Zcash",
     "symbole": "ZEC",
     "rang": 11,
-    "var_24h": -11.641344158858852
-   },
-   {
-    "nom": "Sui",
-    "symbole": "SUI",
-    "rang": 36,
-    "var_24h": -6.746989680680926
+    "var_24h": -11.29762955200082
    },
    {
     "nom": "Ethereum",
     "symbole": "ETH",
     "rang": 3,
-    "var_24h": -6.845458055705139
+    "var_24h": -6.687422501875766
    },
    {
-    "nom": "OpenEden",
-    "symbole": "EDEN",
-    "rang": 302,
-    "var_24h": 12.276406266867054
-   },
-   {
-    "nom": "Zest Protocol",
-    "symbole": "ZEST",
-    "rang": 778,
-    "var_24h": -0.48109676790336237
-   },
-   {
-    "nom": "NEAR Protocol",
-    "symbole": "NEAR",
-    "rang": 24,
-    "var_24h": -9.197697650790397
-   },
-   {
-    "nom": "Ondo",
-    "symbole": "ONDO",
-    "rang": 63,
-    "var_24h": -7.779695379063793
+    "nom": "Sui",
+    "symbole": "SUI",
+    "rang": 36,
+    "var_24h": -6.564446462698975
    },
    {
     "nom": "Solana",
     "symbole": "SOL",
     "rang": 7,
-    "var_24h": -4.590220455831419
+    "var_24h": -4.602590633015221
+   },
+   {
+    "nom": "OpenEden",
+    "symbole": "EDEN",
+    "rang": 305,
+    "var_24h": 13.548035085640391
+   },
+   {
+    "nom": "Zest Protocol",
+    "symbole": "ZEST",
+    "rang": 772,
+    "var_24h": -0.5926556537448641
+   },
+   {
+    "nom": "NEAR Protocol",
+    "symbole": "NEAR",
+    "rang": 24,
+    "var_24h": -9.019196708678392
+   },
+   {
+    "nom": "Ondo",
+    "symbole": "ONDO",
+    "rang": 63,
+    "var_24h": -7.889128909750161
    },
    {
     "nom": "Monad",
     "symbole": "MON",
-    "rang": 140,
-    "var_24h": 5.588943498577433
+    "rang": 139,
+    "var_24h": 5.887630822299097
    }
   ],
   "fear_greed": {
@@ -84,34 +84,16 @@
  },
  "memecoins_solana": [
   {
-   "nom": "TWENIGHT",
-   "symbole": "TWENIGHT",
-   "adresse": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
-   "prix": 0.0001019,
-   "var_1h": -43.83,
-   "var_24h": 323.0,
-   "volume_24h": 1253595.89,
-   "liquidite": 21074.99,
-   "mcap": 101913.0,
-   "age_h": 22.9,
-   "dex": "pumpswap",
-   "url": "https://dexscreener.com/solana/euc2qraj8pkqn1hobgrbkqfpznlq9ohujjveww1wrudp",
-   "origine": "boost top",
-   "socials": [
-    "https://x.com/TWENIGHT_28"
-   ]
-  },
-  {
    "nom": "Butthole Intelligence",
    "symbole": "BI",
    "adresse": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
-   "prix": 0.0001094,
-   "var_1h": 27.84,
-   "var_24h": 139.0,
-   "volume_24h": 985244.44,
-   "liquidite": 40929.67,
-   "mcap": 109406.0,
-   "age_h": 6.4,
+   "prix": 0.0001153,
+   "var_1h": 11.32,
+   "var_24h": 152.0,
+   "volume_24h": 993371.64,
+   "liquidite": 42064.11,
+   "mcap": 115301.0,
+   "age_h": 6.6,
    "dex": "pumpswap",
    "url": "https://dexscreener.com/solana/chhqjakpgkg8qqe4grxrfqwc2jzu7kjh11grgau4wyn6",
    "origine": "boost top",
@@ -123,13 +105,13 @@
    "nom": "Two Hearts",
    "symbole": "2HEARTS",
    "adresse": "6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump",
-   "prix": 0.0003822,
-   "var_1h": -15.07,
-   "var_24h": 401.0,
-   "volume_24h": 854580.64,
-   "liquidite": 39419.57,
-   "mcap": 382216.0,
-   "age_h": 1.7,
+   "prix": 0.0003066,
+   "var_1h": -39.14,
+   "var_24h": 302.0,
+   "volume_24h": 871936.62,
+   "liquidite": 35226.19,
+   "mcap": 306607.0,
+   "age_h": 1.9,
    "dex": "pumpswap",
    "url": "https://dexscreener.com/solana/gaullfnn2ptvqpqogvwchc95mcrhq974knpxgkhffpmm",
    "origine": "nouveau profil",
@@ -141,13 +123,13 @@
    "nom": "Roko's Basilisk",
    "symbole": "BASILISK",
    "adresse": "9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump",
-   "prix": 0.0004442,
-   "var_1h": 34.33,
-   "var_24h": 669.0,
-   "volume_24h": 628743.06,
-   "liquidite": 69432.0,
-   "mcap": 444207.0,
-   "age_h": 2.2,
+   "prix": 0.0004055,
+   "var_1h": 26.56,
+   "var_24h": 602.0,
+   "volume_24h": 638824.66,
+   "liquidite": 66265.08,
+   "mcap": 405533.0,
+   "age_h": 2.4,
    "dex": "pumpswap",
    "url": "https://dexscreener.com/solana/ebyamo9t74pp7wpbei1kdybq3veac8gkngfgaex1yfg9",
    "origine": "nouveau profil",
@@ -157,34 +139,16 @@
    ]
   },
   {
-   "nom": "We are all frens",
-   "symbole": "FRENS",
-   "adresse": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
-   "prix": 0.0001301,
-   "var_1h": -16.32,
-   "var_24h": 164.0,
-   "volume_24h": 498540.84,
-   "liquidite": 44730.43,
-   "mcap": 130122.0,
-   "age_h": 3.8,
-   "dex": "pumpswap",
-   "url": "https://dexscreener.com/solana/5mraumpqu6caqyyjggbya57nhyqadkqczkzbzowparyp",
-   "origine": "nouveau profil",
-   "socials": [
-    "https://x.com/AllFrensX"
-   ]
-  },
-  {
    "nom": "Clanker Terminal",
    "symbole": "CLANKER",
    "adresse": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
-   "prix": 0.000309,
-   "var_1h": -1.18,
-   "var_24h": 500.0,
-   "volume_24h": 496313.18,
-   "liquidite": 36971.93,
-   "mcap": 309047.0,
-   "age_h": 13.2,
+   "prix": 0.000296,
+   "var_1h": -10.43,
+   "var_24h": 475.0,
+   "volume_24h": 499920.37,
+   "liquidite": 36308.02,
+   "mcap": 296046.0,
+   "age_h": 13.4,
    "dex": "raydium",
    "url": "https://dexscreener.com/solana/f1r3oqnaeteaqgrrsyyzenhexf8nqwtqhyhkwgdmphne",
    "origine": "boost top",
@@ -197,13 +161,13 @@
    "nom": "pearl",
    "symbole": "PEARL",
    "adresse": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
-   "prix": 0.0002011,
-   "var_1h": 16.73,
-   "var_24h": 1374.0,
-   "volume_24h": 488542.23,
-   "liquidite": 28635.42,
-   "mcap": 191117.0,
-   "age_h": 757.8,
+   "prix": 0.0002183,
+   "var_1h": 28.91,
+   "var_24h": 1499.0,
+   "volume_24h": 489468.03,
+   "liquidite": 29854.79,
+   "mcap": 207395.0,
+   "age_h": 758.0,
    "dex": "pumpswap",
    "url": "https://dexscreener.com/solana/gjki5jdvehaffppmu7clorkrptaqfyrxbzvwzzfapa14",
    "origine": "boost top",
@@ -216,13 +180,13 @@
    "nom": "Remember Punch",
    "symbole": "PUNCH",
    "adresse": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
-   "prix": 8.353e-05,
-   "var_1h": -23.98,
-   "var_24h": -69.49,
-   "volume_24h": 335002.9,
-   "liquidite": 21647.28,
-   "mcap": 83531.0,
-   "age_h": 92.8,
+   "prix": 8.423e-05,
+   "var_1h": -20.84,
+   "var_24h": -69.78,
+   "volume_24h": 334504.68,
+   "liquidite": 21739.95,
+   "mcap": 84237.0,
+   "age_h": 93.0,
    "dex": "raydium",
    "url": "https://dexscreener.com/solana/digumc14glt7egv9tg37qrb4aggpoytummqd1znk3pem",
    "origine": "boost top",
@@ -235,13 +199,13 @@
    "nom": "Justice For Poppy",
    "symbole": "Poppy",
    "adresse": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
-   "prix": 0.0002045,
-   "var_1h": 0.16,
-   "var_24h": -19.33,
-   "volume_24h": 140600.62,
-   "liquidite": 36956.91,
-   "mcap": 204597.0,
-   "age_h": 182.5,
+   "prix": 0.0002033,
+   "var_1h": -2.49,
+   "var_24h": -16.49,
+   "volume_24h": 139818.07,
+   "liquidite": 36817.78,
+   "mcap": 203344.0,
+   "age_h": 182.7,
    "dex": "pumpswap",
    "url": "https://dexscreener.com/solana/gr2fb1rpzx6xqwfex1tf3hnauckdhxvg21vqf2ynz5jl",
    "origine": "boost top",
@@ -253,13 +217,13 @@
    "nom": "ZOGE",
    "symbole": "ZOGE",
    "adresse": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-   "prix": 0.001277,
-   "var_1h": 0.13,
-   "var_24h": 1.22,
-   "volume_24h": 103037.05,
-   "liquidite": 67734.9,
-   "mcap": 1277335.0,
-   "age_h": 175.4,
+   "prix": 0.00132,
+   "var_1h": 2.95,
+   "var_24h": 7.17,
+   "volume_24h": 104594.07,
+   "liquidite": 68733.69,
+   "mcap": 1320738.0,
+   "age_h": 175.6,
    "dex": "raydium",
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
    "origine": "boost top",
@@ -272,150 +236,150 @@
   {
    "nom": "Cat",
    "description": "pspspspspsp",
-   "mcap": 268415005.0,
-   "var_24h": -8.75139968767898,
-   "nb_tokens": 95
+   "mcap": 267450270.0,
+   "var_24h": -9.415462118856716,
+   "nb_tokens": 94
   },
   {
    "nom": "Dog",
    "description": "Furry friends and funny memes",
-   "mcap": 536498621.0,
-   "var_24h": -8.18670775991003,
+   "mcap": 536304673.0,
+   "var_24h": -8.458174996852945,
    "nb_tokens": 54
   },
   {
    "nom": "AI",
    "description": "Artificial intelligence and agents",
-   "mcap": 1113808998.0,
-   "var_24h": -5.11413818081759,
+   "mcap": 1113189118.0,
+   "var_24h": -5.651207304868558,
    "nb_tokens": 57
   },
   {
    "nom": "Meme Hall of Fame",
    "description": "Established memes, enduring communities",
-   "mcap": 2500093911.0,
-   "var_24h": -7.54684430276271,
+   "mcap": 2499003914.0,
+   "var_24h": -8.287991180215522,
    "nb_tokens": 60
   },
   {
    "nom": "Degen",
    "description": "Chaos, degeneracy and commitment",
-   "mcap": 154260529.0,
-   "var_24h": -6.8372140223941535,
+   "mcap": 154315190.0,
+   "var_24h": -7.702566636066107,
    "nb_tokens": 24
   },
   {
    "nom": "Internet Animals",
    "description": "Famous both online and on-chain",
-   "mcap": 49428092.0,
-   "var_24h": -11.345611896925533,
-   "nb_tokens": 24
+   "mcap": 49240412.0,
+   "var_24h": -12.572257478563268,
+   "nb_tokens": 25
   },
   {
    "nom": "Chinese",
    "description": "救命，我不会说中文!",
-   "mcap": 539146980.0,
-   "var_24h": -2.5859510645124777,
-   "nb_tokens": 50
+   "mcap": 536049065.0,
+   "var_24h": -3.2091924367384226,
+   "nb_tokens": 48
   },
   {
    "nom": "Trump",
    "description": "That guy from The Apprentice",
-   "mcap": 530365720.0,
-   "var_24h": -2.7876103953226368,
+   "mcap": 531033906.0,
+   "var_24h": -2.6674103070764112,
    "nb_tokens": 7
   }
  ],
  "pools_tendance_geckoterminal": [
   {
    "nom": "TWO / SOL",
-   "prix": 0.0033660556697120763,
-   "var_24h": 75.744,
-   "volume_24h": 1832860.48835037,
-   "liquidite": 161216.924,
-   "mcap": 3252028.42444216,
+   "prix": 0.0035314663966396855,
+   "var_24h": 88.028,
+   "volume_24h": 1845382.63768409,
+   "liquidite": 159684.9375,
+   "mcap": 3386483.15584338,
    "cree": "2026-12-09T12:10:13Z"
   },
   {
    "nom": "SKYNET / ANTHRP",
-   "prix": 0.0008224554748737889,
-   "var_24h": 208.839,
-   "volume_24h": 919392.39019526,
-   "liquidite": 94001.9394,
-   "mcap": 860448.290228035,
+   "prix": 0.0007965105639435554,
+   "var_24h": 183.903,
+   "volume_24h": 918113.007618118,
+   "liquidite": 89635.4415,
+   "mcap": 796388.731155609,
    "cree": "2026-09-09T15:28:39Z"
   },
   {
    "nom": "AgenC / SOL",
-   "prix": 0.002552963504969361,
-   "var_24h": -2.794,
-   "volume_24h": 669596.510945995,
-   "liquidite": 185521.7247,
-   "mcap": 2552732.07841717,
+   "prix": 0.00262263082616579,
+   "var_24h": -4.127,
+   "volume_24h": 679394.804311569,
+   "liquidite": 187425.2551,
+   "mcap": 2598141.38868216,
    "cree": "2026-05-01T00:05:27Z"
   },
   {
    "nom": "BROK / WBTC",
-   "prix": 0.001020991800563553,
-   "var_24h": -28.141,
-   "volume_24h": 1250045.9248228,
-   "liquidite": 101619.7409,
-   "mcap": 988798.558342987,
+   "prix": 0.000958494175703569,
+   "var_24h": -43.215,
+   "volume_24h": 1164023.83374852,
+   "liquidite": 97344.8251,
+   "mcap": 931842.343535393,
    "cree": "2026-12-12T08:11:11Z"
   },
   {
-   "nom": "Punch / SOL",
-   "prix": 0.001427809206229575,
-   "var_24h": -30.79,
-   "volume_24h": 1181801.1544829,
-   "liquidite": 260716.611,
-   "mcap": 1426088.9878163,
-   "cree": "2026-02-05T09:01:05Z"
-  },
-  {
    "nom": "ORDILINK / WBTC",
-   "prix": 0.0001116132013629494,
-   "var_24h": -57.542,
-   "volume_24h": 483417.994298843,
-   "liquidite": 30140.483,
-   "mcap": 104910.083092564,
+   "prix": 9.801802305347481e-05,
+   "var_24h": -57.422,
+   "volume_24h": 475885.269307961,
+   "liquidite": 28331.0171,
+   "mcap": 92131.3860167115,
    "cree": "2026-12-13T16:40:45Z"
   },
   {
+   "nom": "Punch / SOL",
+   "prix": 0.0013149731675920668,
+   "var_24h": -36.831,
+   "volume_24h": 1200558.40119341,
+   "liquidite": 252037.2243,
+   "mcap": 1315535.4181422,
+   "cree": "2026-02-05T09:01:05Z"
+  },
+  {
    "nom": "WEIGHTS / SOL",
-   "prix": 0.00013943457724026692,
-   "var_24h": -50.562,
-   "volume_24h": 2451910.4972759,
-   "liquidite": 29322.5381,
-   "mcap": 136877.136770607,
+   "prix": 0.00013283213209649918,
+   "var_24h": -42.576,
+   "volume_24h": 2421995.53588585,
+   "liquidite": 28060.7817,
+   "mcap": 130162.56998663,
    "cree": "2026-12-14T03:06:36Z"
   },
   {
    "nom": "TRUMP / USDC",
-   "prix": 0.7248885233793263,
-   "var_24h": -4.851,
-   "volume_24h": 2622028.09212061,
-   "liquidite": 3064723.637,
-   "mcap": 234536327.491331,
+   "prix": 0.7220071002070496,
+   "var_24h": -6.061,
+   "volume_24h": 2609404.20385577,
+   "liquidite": 3058441.8871,
+   "mcap": 233925159.716151,
    "cree": "2025-01-18T06:53:58Z"
   },
   {
-   "nom": "snowball / SOL",
-   "prix": 0.0005464431001203146,
-   "var_24h": 27.857,
-   "volume_24h": 436126.151406586,
-   "liquidite": 115682.2827,
-   "mcap": 513601.916683959,
-   "cree": "2025-12-18T17:58:34Z"
+   "nom": "Inscribe / SOL",
+   "prix": 9.296188509555593e-06,
+   "var_24h": -52.356,
+   "volume_24h": 1341162.38276885,
+   "liquidite": 5847.891,
+   "mcap": 9296.18851,
+   "cree": "2026-12-14T12:12:55Z"
   },
   {
-   "nom": "BCAT / WBTC",
-   "prix": 0.0001239355020997064,
-   "var_24h": -38.047,
-   "volume_24h": 489341.369753803,
-   "liquidite": 30996.4855,
-   "mcap": 118373.781454452,
-   "cree": "2026-12-11T16:08:29Z"
+   "nom": "snowball / SOL",
+   "prix": 0.0005417209650378018,
+   "var_24h": 20.303,
+   "volume_24h": 436019.380069947,
+   "liquidite": 115019.5858,
+   "mcap": 509163.581498179,
+   "cree": "2025-12-18T17:58:34Z"
   }
  ],
  "news": [
