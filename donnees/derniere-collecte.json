@@ -1,371 +1,403 @@
 {
- "genere_le": "2026-12-30T12:37:19.624939+00:00",
+ "genere_le": "2026-12-31T12:54:36.074857+00:00",
  "marche": {
   "prix": {
    "bitcoin": {
-    "usd": 48620,
-    "var_24h": 0.5836726325837841
+    "usd": 50931,
+    "var_24h": 4.691790086428476
    },
    "ethereum": {
-    "usd": 1574.83,
-    "var_24h": 1.6528223287342465
+    "usd": 1637.8,
+    "var_24h": 3.8323436838215175
    },
    "solana": {
-    "usd": 60.26,
-    "var_24h": 1.3056655698077173
+    "usd": 62.49,
+    "var_24h": 3.619741459926048
    }
   },
   "trending": [
    {
-    "nom": "Bittensor",
-    "symbole": "TAO",
-    "rang": 40,
-    "var_24h": -9.004157132219149
+    "nom": "Starknet",
+    "symbole": "STRK",
+    "rang": 82,
+    "var_24h": 23.150503649405525
    },
    {
     "nom": "Magma Finance",
     "symbole": "MAGMA",
-    "rang": 79,
-    "var_24h": 144.81534372207048
+    "rang": 75,
+    "var_24h": 5.275834887509716
+   },
+   {
+    "nom": "Bittensor",
+    "symbole": "TAO",
+    "rang": 41,
+    "var_24h": 1.8760736991755917
    },
    {
     "nom": "Zcash",
     "symbole": "ZEC",
     "rang": 10,
-    "var_24h": 15.952833063101618
-   },
-   {
-    "nom": "Starknet",
-    "symbole": "STRK",
-    "rang": 90,
-    "var_24h": 23.863869871089655
-   },
-   {
-    "nom": "Venice Token",
-    "symbole": "VVV",
-    "rang": 43,
-    "var_24h": -4.342663294478983
-   },
-   {
-    "nom": "RedStone",
-    "symbole": "RED",
-    "rang": 251,
-    "var_24h": 92.9780582390885
+    "var_24h": 10.77454994721769
    },
    {
     "nom": "NEAR Protocol",
     "symbole": "NEAR",
     "rang": 24,
-    "var_24h": 8.67957103648295
+    "var_24h": 8.143480544033238
+   },
+   {
+    "nom": "Bitcoin",
+    "symbole": "BTC",
+    "rang": 1,
+    "var_24h": 4.739590365918876
    },
    {
     "nom": "Hyperliquid",
     "symbole": "HYPE",
     "rang": 11,
-    "var_24h": -3.125552872279029
+    "var_24h": 9.676135530467109
    },
    {
-    "nom": "Sui",
-    "symbole": "SUI",
-    "rang": 36,
-    "var_24h": 1.4273268677114874
+    "nom": "Aero",
+    "symbole": "AERO",
+    "rang": 109,
+    "var_24h": 10.13846460762189
    },
    {
-    "nom": "Bitway",
-    "symbole": "BTW",
-    "rang": 113,
-    "var_24h": -8.576009223272171
+    "nom": "Venice Token",
+    "symbole": "VVV",
+    "rang": 43,
+    "var_24h": -1.7341240534354627
+   },
+   {
+    "nom": "Canton",
+    "symbole": "CC",
+    "rang": 21,
+    "var_24h": 6.067919918538331
    }
   ],
   "fear_greed": {
-   "valeur": 10,
+   "valeur": 19,
    "label": "Peur extrême"
   }
  },
  "memecoins_solana": [
   {
-   "nom": "The Claude Terminator",
-   "symbole": "Claudinator",
-   "adresse": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
-   "prix": 0.0003743,
-   "var_1h": 8.39,
-   "var_24h": 859.0,
-   "volume_24h": 2240142.96,
-   "liquidite": 61417.62,
-   "mcap": 372891.0,
-   "age_h": 13.2,
+   "nom": "Justice For Katniss",
+   "symbole": "Katniss",
+   "adresse": "6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump",
+   "prix": 0.000178,
+   "var_1h": -43.89,
+   "var_24h": 568.0,
+   "volume_24h": 903560.99,
+   "liquidite": 29052.84,
+   "mcap": 177767.0,
+   "age_h": 3.6,
    "dex": "pumpswap",
-   "url": "https://dexscreener.com/solana/8henqqoagxj3g9wgx1dgpb5x6yxpdyfzjk3nfzq2giym",
-   "origine": "boost top",
+   "url": "https://dexscreener.com/solana/9cahmwcvdawdy9dyeyttaamgdjwazdgj4mrkizknr2d4",
+   "origine": "nouveau profil",
    "socials": [
-    "https://x.com/ClaudinatorMeme"
+    "https://x.com/thedev1738/status/2138565323540316578?s=46"
    ]
   },
   {
-   "nom": "Quinnie AI",
-   "symbole": "QUINNIE",
-   "adresse": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
-   "prix": 0.0001738,
-   "var_1h": -1.94,
-   "var_24h": 382.0,
-   "volume_24h": 750990.06,
-   "liquidite": 27857.8,
-   "mcap": 172076.0,
-   "age_h": 12.1,
+   "nom": "three.ws",
+   "symbole": "three",
+   "adresse": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+   "prix": 0.00144,
+   "var_1h": 2.12,
+   "var_24h": 94.09,
+   "volume_24h": 718460.75,
+   "liquidite": 215938.63,
+   "mcap": 1435848.0,
+   "age_h": 5909.8,
    "dex": "pumpswap",
-   "url": "https://dexscreener.com/solana/eqfvjhtrrzkcvqxcjxkyniucazn1tuthbnzzpjjrpaz6",
+   "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
    "origine": "boost top",
    "socials": [
-    "https://x.com/Quinnie_AI"
+    "https://x.com/trythreews"
    ]
   },
   {
-   "nom": "WOFL",
-   "symbole": "WOFL",
-   "adresse": "EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX",
-   "prix": 0.0001777,
-   "var_1h": -21.71,
-   "var_24h": 481.0,
-   "volume_24h": 705716.17,
-   "liquidite": 29706.99,
-   "mcap": 177788.0,
-   "age_h": 22.1,
+   "nom": "Gabl TV",
+   "symbole": "GABL",
+   "adresse": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
+   "prix": 0.0001903,
+   "var_1h": 672.0,
+   "var_24h": 672.0,
+   "volume_24h": 412849.66,
+   "liquidite": 29111.09,
+   "mcap": 188660.0,
+   "age_h": 0.6,
+   "dex": "pumpswap",
+   "url": "https://dexscreener.com/solana/gdyj7l6dy6pgefuer8pvn9mumogmnhhjqzkdbxdd2i3n",
+   "origine": "nouveau profil",
+   "socials": [
+    "https://x.com/gabltv"
+   ]
+  },
+  {
+   "nom": "ZOGE",
+   "symbole": "ZOGE",
+   "adresse": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+   "prix": 0.00189,
+   "var_1h": -0.57,
+   "var_24h": 8.12,
+   "volume_24h": 102235.12,
+   "liquidite": 109941.97,
+   "mcap": 1890589.0,
+   "age_h": 566.4,
    "dex": "raydium",
-   "url": "https://dexscreener.com/solana/dfvc4dg3wqbkntwearrvfznckqxjhwun55cyscbfw3ot",
+   "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
    "origine": "boost top",
    "socials": [
-    "https://x.com/i/communities/2003309040021967266",
-    "https://t.me/TheWoflCoin"
-   ]
-  },
-  {
-   "nom": "Spoderman Fidel",
-   "symbole": "FIDEL",
-   "adresse": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
-   "prix": 0.0001055,
-   "var_1h": -1.46,
-   "var_24h": -36.67,
-   "volume_24h": 443552.05,
-   "liquidite": 24941.3,
-   "mcap": 100327.0,
-   "age_h": 32.6,
-   "dex": "pumpswap",
-   "url": "https://dexscreener.com/solana/yrbx4c9hthd3balkdlwofu8udg12jjkgqx79e5fkp79",
-   "origine": "boost top",
-   "socials": [
-    "https://x.com/spoderfidel",
-    "https://t.me/SpoderFidel"
+    "https://x.com/zogecoin_solana"
    ]
   }
  ],
  "narratifs": [
   {
+   "nom": "Cat",
+   "description": "pspspspspsp",
+   "mcap": 348666357.0,
+   "var_24h": 5.271817079182089,
+   "nb_tokens": 96
+  },
+  {
    "nom": "AI",
    "description": "Artificial intelligence and agents",
-   "mcap": 1231857008.0,
-   "var_24h": 0.3196130875112533,
-   "nb_tokens": 63
+   "mcap": 1236582799.0,
+   "var_24h": 0.7917424490509323,
+   "nb_tokens": 65
   },
   {
    "nom": "Meme Hall of Fame",
    "description": "Established memes, enduring communities",
-   "mcap": 594952778306.0,
-   "var_24h": 99.53724061231279,
+   "mcap": 2879733976.0,
+   "var_24h": 1.8064937034307726,
    "nb_tokens": 58
-  },
-  {
-   "nom": "Cat",
-   "description": "pspspspspsp",
-   "mcap": 330358865.0,
-   "var_24h": 2.571781237570891,
-   "nb_tokens": 98
-  },
-  {
-   "nom": "Dog",
-   "description": "Furry friends and funny memes",
-   "mcap": 592794718598.0,
-   "var_24h": 99.8926840181502,
-   "nb_tokens": 60
   },
   {
    "nom": "Chinese",
    "description": "救命，我不会说中文!",
-   "mcap": 673255812.0,
-   "var_24h": 4.547689056954956,
-   "nb_tokens": 53
+   "mcap": 665221037.0,
+   "var_24h": -1.8278874625142911,
+   "nb_tokens": 56
   },
   {
-   "nom": "Stonks",
-   "description": "Not financial advice",
-   "mcap": 329361312.0,
-   "var_24h": 0.03145074242441557,
-   "nb_tokens": 10
+   "nom": "Dog",
+   "description": "Furry friends and funny memes",
+   "mcap": 674618790.0,
+   "var_24h": 1.6486139317596964,
+   "nb_tokens": 62
+  },
+  {
+   "nom": "Character",
+   "description": "Crypto native characters and mascots",
+   "mcap": 2049974825.0,
+   "var_24h": 1.566181933219845,
+   "nb_tokens": 41
   },
   {
    "nom": "TikTok",
    "description": "If it trends, it trades",
-   "mcap": 6515246.0,
-   "var_24h": 2.8129763520935325,
-   "nb_tokens": 17
+   "mcap": 6372462.0,
+   "var_24h": -1.7900974733245936,
+   "nb_tokens": 18
   },
   {
-   "nom": "Elon Musk",
-   "description": "All roads lead to Rocketman",
-   "mcap": 125286547.0,
-   "var_24h": 0.1465612285433987,
-   "nb_tokens": 27
+   "nom": "Stonks",
+   "description": "Not financial advice",
+   "mcap": 346026500.0,
+   "var_24h": 4.746880017041471,
+   "nb_tokens": 10
   }
  ],
  "pools_tendance_geckoterminal": [
   {
-   "nom": "PRIME / SOL",
-   "prix": 2.372191164277762e-05,
-   "var_24h": 13.267,
-   "volume_24h": 43951.7007853297,
-   "liquidite": 9112.2734,
-   "mcap": 23721.91164,
-   "cree": "2026-12-29T08:49:15Z"
-  },
-  {
-   "nom": "2027 / SOL",
-   "prix": 0.0012532441598140857,
-   "var_24h": -30.71,
-   "volume_24h": 8203711.69173595,
-   "liquidite": 99746.3242,
-   "mcap": 1205197.67022881,
-   "cree": "2026-12-28T03:43:48Z"
-  },
-  {
-   "nom": "Max / SOL",
-   "prix": 0.0026869947464150156,
-   "var_24h": 813.797,
-   "volume_24h": 5840829.08811111,
-   "liquidite": 140322.9701,
-   "mcap": 2607331.69498539,
-   "cree": "2026-12-27T20:17:35Z"
-  },
-  {
-   "nom": "QUANT / SOL",
-   "prix": 0.00029166198576542314,
-   "var_24h": -45.391,
-   "volume_24h": 1180621.66088879,
-   "liquidite": 40722.5783,
-   "mcap": 288022.936575129,
-   "cree": "2026-12-29T06:25:00Z"
+   "nom": "RAT / SOL",
+   "prix": 0.00013826825696847077,
+   "var_24h": 470.03,
+   "volume_24h": 2029002.93700595,
+   "liquidite": 26233.5595,
+   "mcap": 138268.257,
+   "cree": "2026-12-30T19:27:48Z"
   },
   {
    "nom": "AINN / SOL",
-   "prix": 0.0009986499736969817,
-   "var_24h": 3851.811,
-   "volume_24h": 3951922.62854285,
-   "liquidite": 74739.2029,
-   "mcap": 962562.663052832,
+   "prix": 0.0017298576844591404,
+   "var_24h": 77.386,
+   "volume_24h": 4339251.20440417,
+   "liquidite": 109311.1156,
+   "mcap": 1687400.66751243,
    "cree": "2026-12-30T04:45:50Z"
   },
   {
-   "nom": "CLAUDIA / SOL",
-   "prix": 0.00726126876414589,
-   "var_24h": 0.097,
-   "volume_24h": 744210.110389743,
-   "liquidite": 418583.5571,
-   "mcap": 6863424.12137365,
-   "cree": "2026-10-07T01:44:30Z"
+   "nom": "Max / SOL",
+   "prix": 0.0037809207096357353,
+   "var_24h": 28.61,
+   "volume_24h": 5224587.47329837,
+   "liquidite": 178738.6547,
+   "mcap": 3703651.68798363,
+   "cree": "2026-12-27T20:17:35Z"
   },
   {
-   "nom": "SOLC / SOL",
-   "prix": 0.0012454315251757685,
-   "var_24h": 34.056,
-   "volume_24h": 611636.144523638,
-   "liquidite": 106355.0493,
-   "mcap": 1206529.64987767,
-   "cree": "2026-12-21T00:28:28Z"
+   "nom": "2027 / SOL",
+   "prix": 0.0007528189632503726,
+   "var_24h": -40.595,
+   "volume_24h": 1524089.84643273,
+   "liquidite": 81046.3368,
+   "mcap": 723553.807126872,
+   "cree": "2026-12-28T03:43:48Z"
   },
   {
-   "nom": "TROLL / SOL",
-   "prix": 0.030348211592880522,
-   "var_24h": -5.292,
-   "volume_24h": 493205.496048201,
-   "liquidite": 2020709.5574,
-   "mcap": 30310036.4080913,
-   "cree": "2025-04-20T18:30:26Z"
+   "nom": "faucet / SOL",
+   "prix": 0.00046064159901659617,
+   "var_24h": 1742.685,
+   "volume_24h": 3951863.83539161,
+   "liquidite": 51065.5541,
+   "mcap": 438668.618961066,
+   "cree": "2026-12-31T06:20:31Z"
   },
   {
-   "nom": "2028 / SOL",
-   "prix": 0.00021048280280269464,
-   "var_24h": 695.468,
-   "volume_24h": 5067327.95461662,
-   "liquidite": 35850.3775,
-   "mcap": 206449.115888626,
-   "cree": "2026-12-29T16:32:47Z"
+   "nom": "MM / SOL",
+   "prix": 0.0002040315472821806,
+   "var_24h": 730.342,
+   "volume_24h": 4064237.17904484,
+   "liquidite": 34359.5329,
+   "mcap": 198636.633365063,
+   "cree": "2026-12-30T13:31:13Z"
   },
   {
-   "nom": "FIDEL / SOL",
-   "prix": 9.679906503559996e-05,
-   "var_24h": -44.919,
-   "volume_24h": 609822.67611948,
-   "liquidite": 23720.6226,
-   "mcap": 91622.6584871289,
-   "cree": "2026-12-29T04:03:27Z"
+   "nom": "PRIME / SOL",
+   "prix": 2.7198499076920506e-05,
+   "var_24h": 10.532,
+   "volume_24h": 6905.685411088,
+   "liquidite": 9908.6475,
+   "mcap": 27198.49908,
+   "cree": "2026-12-29T08:49:15Z"
+  },
+  {
+   "nom": "three / SOL",
+   "prix": 0.0014151554422959102,
+   "var_24h": 92.397,
+   "volume_24h": 816415.964053201,
+   "liquidite": 214878.6231,
+   "mcap": 1423459.10859155,
+   "cree": "2026-05-01T00:00:02Z"
+  },
+  {
+   "nom": "POPCAT / SOL",
+   "prix": 0.025910709364688596,
+   "var_24h": 7.748,
+   "volume_24h": 4421238.29874591,
+   "liquidite": 2102244.6681,
+   "mcap": 25391942.4963329,
+   "cree": "2023-12-12T22:00:11Z"
+  },
+  {
+   "nom": "$1 / SOL",
+   "prix": 0.0013595058870978318,
+   "var_24h": 45.409,
+   "volume_24h": 279565.841542698,
+   "liquidite": 359977.751,
+   "mcap": 1352557.2041451,
+   "cree": "2024-11-24T12:44:07Z"
   }
  ],
  "news": [
   {
-   "source": "CoinDesk",
-   "titre": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-   "lien": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-   "date": "2026-12-30T05:04:37+00:00",
-   "resume": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund.",
+   "source": "Decrypt",
+   "titre": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+   "lien": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+   "date": "2026-12-30T16:36:58+00:00",
+   "resume": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
    "mots_cles": [
     "solana",
-    "etf"
+    "hack",
+    "exploit"
    ],
    "crypto": true
   },
   {
-   "source": "Cointelegraph",
-   "titre": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-   "lien": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T03:58:16+00:00",
-   "resume": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+   "source": "CoinDesk",
+   "titre": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+   "lien": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+   "date": "2026-12-30T15:11:40+00:00",
+   "resume": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months.",
    "mots_cles": [
     "solana",
+    "hack",
     "exploit"
    ],
    "crypto": true
   },
   {
    "source": "Cointelegraph",
-   "titre": "21Shares to shutter 9 US crypto ETFs in January",
-   "lien": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T23:02:40+00:00",
-   "resume": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+   "titre": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+   "lien": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T12:40:29+00:00",
+   "resume": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
    "mots_cles": [
-    "solana",
-    "etf"
-   ],
-   "crypto": true
-  },
-  {
-   "source": "Cointelegraph",
-   "titre": "Solana lender Save to shut down after exploit, citing AI security risks",
-   "lien": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T21:59:45+00:00",
-   "resume": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
-   "mots_cles": [
-    "solana",
+    "hack",
     "exploit"
    ],
    "crypto": true
   },
   {
    "source": "Decrypt",
-   "titre": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-   "lien": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "date": "2026-12-29T21:36:03+00:00",
-   "resume": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
+   "titre": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+   "lien": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "date": "2026-12-30T17:01:02+00:00",
+   "resume": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
    "mots_cles": [
-    "hack",
-    "exploit"
+    "solana",
+    "etf"
+   ],
+   "crypto": true
+  },
+  {
+   "source": "Cointelegraph",
+   "titre": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "lien": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T08:38:29+00:00",
+   "resume": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+   "mots_cles": [
+    "etf"
+   ],
+   "crypto": true
+  },
+  {
+   "source": "Cointelegraph",
+   "titre": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "lien": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T20:04:25+00:00",
+   "resume": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
+   "mots_cles": [
+    "etf"
+   ],
+   "crypto": true
+  },
+  {
+   "source": "CoinDesk",
+   "titre": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+   "lien": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+   "date": "2026-12-30T13:01:01+00:00",
+   "resume": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether.",
+   "mots_cles": [
+    "hack"
+   ],
+   "crypto": true
+  },
+  {
+   "source": "Journal du Coin",
+   "titre": "Initia ferme sa blockchain après trois piratages et transfère son jeton INIT sur Ethereum",
+   "lien": "https://journalducoin.com/actualites/initia-ferme-blockchain-trois-piratages-init-ethereum/",
+   "date": "2026-12-30T12:40:00+00:00",
+   "resume": "Après trois piratages et 6,8 millions de dollars de pertes, Initia arrête sa blockchain. L’INIT migre vers Ethereum au taux de un pour un. L’article Initia ferme sa blockchain après trois piratages et transfère son jeton INIT sur Ethereum est apparu en premier sur Journal du Coin…",
+   "mots_cles": [
+    "piratage"
    ],
    "crypto": true
   },
@@ -382,197 +414,46 @@
   },
   {
    "source": "Cointelegraph",
-   "titre": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-   "lien": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T10:25:56+00:00",
-   "resume": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
-   "mots_cles": [
-    "binance"
-   ],
+   "titre": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+   "lien": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T12:30:00+00:00",
+   "resume": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+   "mots_cles": [],
    "crypto": true
   },
   {
    "source": "Cointelegraph",
-   "titre": "Bittensor stops producing blocks amid suspected crypto exploit",
-   "lien": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T10:01:06+00:00",
-   "resume": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
-   "mots_cles": [
-    "exploit"
-   ],
+   "titre": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "lien": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T10:25:50+00:00",
+   "resume": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+   "mots_cles": [],
    "crypto": true
   },
   {
    "source": "The Block",
-   "titre": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-   "lien": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
-   "date": "2026-12-30T09:01:02+00:00",
-   "resume": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
-   "mots_cles": [
-    "hack"
-   ],
+   "titre": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+   "lien": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+   "date": "2026-12-31T09:13:35+00:00",
+   "resume": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
+   "mots_cles": [],
    "crypto": true
   },
   {
    "source": "Cryptoast",
-   "titre": "Crypto : faudra-t-il bientôt résister au quantique pour être listé sur un exchange ?",
-   "lien": "https://cryptoast.fr/crypto-faudra-t-il-bientot-resister-au-quantique-pour-etre-liste-sur-un-exchange/",
-   "date": "2026-12-29T17:42:05+00:00",
-   "resume": "La Corée du Sud veut que ses plateformes d'échange vérifient si une crypto est préparée à la menace quantique avant son listing. C'est une première à notre connaissance, et Bitcoin, comme d'autres grandes cryptos, n'est pas encore prêt. L'idée pourrait-elle être reprise ailleurs …",
-   "mots_cles": [
-    "listing"
-   ],
-   "crypto": true
-  },
-  {
-   "source": "Cointelegraph",
-   "titre": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "lien": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T17:41:49+00:00",
-   "resume": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
-   "mots_cles": [
-    "hack"
-   ],
-   "crypto": true
-  },
-  {
-   "source": "The Block",
-   "titre": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-   "lien": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-   "date": "2026-12-29T16:17:58+00:00",
-   "resume": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
-   "mots_cles": [
-    "exploit"
-   ],
-   "crypto": true
-  },
-  {
-   "source": "Decrypt",
-   "titre": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-   "lien": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-   "date": "2026-12-29T12:01:04+00:00",
-   "resume": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
-   "mots_cles": [
-    "hack"
-   ],
-   "crypto": true
-  },
-  {
-   "source": "Cointelegraph",
-   "titre": "Crypto’s biggest market winners and losers of 2026",
-   "lien": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T11:00:00+00:00",
-   "resume": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
-   "mots_cles": [
-    "pump.fun"
-   ],
-   "crypto": true
-  },
-  {
-   "source": "Cryptoast",
-   "titre": "Bitcoin : un détenteur ouvre 103 pièces physiques Casascius estimées à 50 millions de dollars",
-   "lien": "https://cryptoast.fr/bitcoin-detenteur-ouvre-103-pieces-physiques-casascius-estimees-50-millions-dollars/",
-   "date": "2026-12-30T12:15:58+00:00",
-   "resume": "Le détenteur d’une quantité visiblement importante de pièces physiques Casascius du Bitcoin est en train d’encaisser sa collection, pour un total actuellement estimé à 103 unités descellées. Une opération qui représente désormais la somme de 50 millions de dollars. L’article Bitc…",
+   "titre": "Le bitcoin repasse au-dessus de 51 000 dollars et fait payer les vendeurs à découvert",
+   "lien": "https://cryptoast.fr/bitcoin-51000-dollars-liquidations-vendeurs-decouvert/",
+   "date": "2026-12-31T08:16:47+00:00",
+   "resume": "Le bitcoin est repassé au-dessus de 51 000 dollars après avoir gagné plus de 6 % en 24 heures. Le rebond, amorcé peu après l’annonce d’un compromis entre développeurs sur le projet Waystone, a entraîné la liquidation de 603 millions de dollars de positions vendeuses sur l’ensembl…",
    "mots_cles": [],
    "crypto": true
   },
   {
    "source": "CoinDesk",
-   "titre": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-   "lien": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
-   "date": "2026-12-30T11:55:26+00:00",
-   "resume": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details.",
-   "mots_cles": [],
-   "crypto": true
-  },
-  {
-   "source": "Cryptoast",
-   "titre": "Les 6 conseils pour se préparer à une cyberattaque majeure",
-   "lien": "https://cryptoast.fr/cyberattaque-majeure-conseils-preparation/",
-   "date": "2026-12-30T11:52:09+00:00",
-   "resume": "Que faire si une cyberattaque bloque l’accès à votre compte bancaire ou rend les paiements par carte impossibles ? Cryptoast a interrogé Frédéric Ocana, spécialiste de la cybersécurité, sur les précautions à prendre. Des espèces en petites coupures à la sauvegarde de votre portef…",
-   "mots_cles": [],
-   "crypto": true
-  },
-  {
-   "source": "Cointelegraph",
-   "titre": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-   "lien": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T11:44:23+00:00",
-   "resume": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
-   "mots_cles": [],
-   "crypto": true
-  },
-  {
-   "source": "Cryptoast",
-   "titre": "Bittensor suspend sa blockchain après des transferts suspects, le wTAO chute de 77 %",
-   "lien": "https://cryptoast.fr/bittensor-transferts-suspects-wtao-chute-77-pourcent/",
-   "date": "2026-12-30T11:01:49+00:00",
-   "resume": "Bittensor a rouvert son réseau après une attaque qui a entraîné des transferts estimés à quelque 38 millions de dollars en TAO. L’équipe annonce avoir corrigé la faille et récupéré une partie des fonds. Sur Ethereum, le wTAO a plongé de 77 % pendant la vague de ventes. L’article …",
-   "mots_cles": [],
-   "crypto": true
-  },
-  {
-   "source": "Cointelegraph",
-   "titre": "Three ways crypto could deepen its ties with Wall Street in 2027",
-   "lien": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T11:00:00+00:00",
-   "resume": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
-   "mots_cles": [],
-   "crypto": true
-  },
-  {
-   "source": "Cryptoast",
-   "titre": "20 000 nouveaux bitcoins rattachés à Satoshi ?",
-   "lien": "https://cryptoast.fr/bitcoin-satoshi-nakamoto-20000-btc-supplementaires-conor-grogan/",
-   "date": "2026-12-30T10:25:12+00:00",
-   "resume": "Le chercheur Conor Grogan vient de publier une analyse détaillée sur les premières années de Bitcoin (BTC). Elle attribue à Satoshi Nakamoto environ 1,116 million de BTC, soit plus de 20 000 BTC supplémentaires par rapport aux précédentes estimations publiques qui faisaient conse…",
-   "mots_cles": [],
-   "crypto": true
-  },
-  {
-   "source": "CoinDesk",
-   "titre": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-   "lien": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-   "date": "2026-12-30T10:15:47+00:00",
-   "resume": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market.",
-   "mots_cles": [],
-   "crypto": true
-  },
-  {
-   "source": "CoinDesk",
-   "titre": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
-   "lien": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
-   "date": "2026-12-30T10:14:59+00:00",
-   "resume": "The AI platform uses part of its sales to buy and destroy VVV, and plans to halve the number of new tokens it creates annually, with cuts starting Jan. 5.",
-   "mots_cles": [],
-   "crypto": true
-  },
-  {
-   "source": "Cointelegraph",
-   "titre": "What EU crypto users need to know about the Jan. 1 tax deadline",
-   "lien": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T08:09:35+00:00",
-   "resume": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
-   "mots_cles": [],
-   "crypto": true
-  },
-  {
-   "source": "Cointelegraph",
-   "titre": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-   "lien": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T07:44:17+00:00",
-   "resume": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
-   "mots_cles": [],
-   "crypto": true
-  },
-  {
-   "source": "CoinDesk",
-   "titre": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
-   "lien": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
-   "date": "2026-12-30T06:01:00+00:00",
-   "resume": "Indian authorities allege the exchange used stablecoins to buy cryptocurrencies overseas without complying with foreign exchange laws. A parliamentary report suggests the practice is widespread among domestic exchanges.",
+   "titre": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+   "lien": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+   "date": "2026-12-31T07:29:15+00:00",
+   "resume": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting phase-out deadlines by years.",
    "mots_cles": [],
    "crypto": true
   },
@@ -580,35 +461,143 @@
    "source": "Cointelegraph",
    "titre": "Here’s what happened in crypto today",
    "lien": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-30T06:00:00+00:00",
+   "date": "2026-12-31T06:00:00+00:00",
    "resume": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "mots_cles": [],
    "crypto": true
   },
   {
-   "source": "CoinDesk",
-   "titre": "Here's how bitcoin and XRP bear markets keep getting deeper",
-   "lien": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-   "date": "2026-12-30T05:47:16+00:00",
-   "resume": "Each bear-market low in bitcoin and XRP has sunk further below the 200-week average than the one before, a sign crypto's parabolic era may be over.",
+   "source": "Cointelegraph",
+   "titre": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "lien": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T05:09:07+00:00",
+   "resume": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
    "mots_cles": [],
    "crypto": true
   },
   {
    "source": "CoinDesk",
-   "titre": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-   "lien": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-   "date": "2026-12-30T04:50:01+00:00",
-   "resume": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7% gain, while HYPE dropped more than 5%.",
+   "titre": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+   "lien": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+   "date": "2026-12-31T04:39:51+00:00",
+   "resume": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
    "mots_cles": [],
    "crypto": true
   },
   {
    "source": "Cointelegraph",
-   "titre": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "lien": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "date": "2026-12-29T22:12:43+00:00",
-   "resume": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+   "titre": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "lien": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-31T02:14:05+00:00",
+   "resume": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "Cointelegraph",
+   "titre": "NSA names cryptographic algorithms at risk from AI advances",
+   "lien": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T23:26:58+00:00",
+   "resume": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "The Block",
+   "titre": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+   "lien": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+   "date": "2026-12-30T22:31:02+00:00",
+   "resume": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "The Block",
+   "titre": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+   "lien": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+   "date": "2026-12-30T22:00:42+00:00",
+   "resume": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "Cointelegraph",
+   "titre": "Fed officials float larger rate hikes as inflation progress stalls",
+   "lien": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T21:46:13+00:00",
+   "resume": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "CoinDesk",
+   "titre": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+   "lien": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+   "date": "2026-12-30T21:43:03+00:00",
+   "resume": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "Cryptoast",
+   "titre": "Krach crypto : 2 500 milliards de dollars évaporés depuis le sommet d’octobre 2025",
+   "lien": "https://cryptoast.fr/krach-crypto-2500-milliards-perdus-depuis-sommet-bitcoin/",
+   "date": "2026-12-30T21:30:46+00:00",
+   "resume": "Le marché des cryptomonnaies a perdu près de 2 500 milliards de dollars de capitalisation depuis son sommet d’octobre 2025. Si la menace quantique semble s’être imposée comme le principal moteur récent de la chute, il faut compter en plus une concurrence frontale avec l’intellige…",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "Cointelegraph",
+   "titre": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+   "lien": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T19:38:27+00:00",
+   "resume": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "Cointelegraph",
+   "titre": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+   "lien": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T19:09:45+00:00",
+   "resume": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "The Block",
+   "titre": "The Trillion-Dollar Haircut",
+   "lien": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+   "date": "2026-12-30T17:35:00+00:00",
+   "resume": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a first since 2024. Centr…",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "The Block",
+   "titre": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+   "lien": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+   "date": "2026-12-30T17:22:18+00:00",
+   "resume": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "CoinDesk",
+   "titre": "New York says new stablecoin regime meets GENIUS Act standards",
+   "lien": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+   "date": "2026-12-30T16:47:55+00:00",
+   "resume": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days.",
+   "mots_cles": [],
+   "crypto": true
+  },
+  {
+   "source": "Cointelegraph",
+   "titre": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "lien": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "date": "2026-12-30T16:21:32+00:00",
+   "resume": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
    "mots_cles": [],
    "crypto": true
   }
@@ -617,46 +606,40 @@
  "reddit": [],
  "cto": [
   {
-   "adresse": "E8Y69HcRmim4QvrpUoGXxYijQVgQ5MEwUD5wmbtxpump",
-   "lien": "https://dexscreener.com/solana/e8y69hcrmim4qvrpuogxxyijqvgq5mewud5wmbtxpump",
-   "description": "po the panda",
-   "date": "2026-12-30T08:37:06.482Z"
+   "adresse": "HaqXzCfeyUma4QZdXdGoWNGvW73jY7R47nvotJ3Epump",
+   "lien": "https://dexscreener.com/solana/haqxzcfeyuma4qzdxdgowngvw73jy7r47nvotj3epump",
+   "description": "Open source Solana library for the Blood language, plus a free coin, wallet and transaction checker at bloodsolanacom Never holds keys. $bSOL is the project's coin. Dev: Ember (@emberetme) updating it…",
+   "date": "2026-12-31T11:39:17.000Z"
   },
   {
-   "adresse": "4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump",
-   "lien": "https://dexscreener.com/solana/4flusibtimsjrmyqny5sguvsadr7uwrt3cztur4npump",
-   "description": "A peer-to-peer platform for apps that no company controls Decentralize Everything",
-   "date": "2026-12-30T00:16:12.445Z"
+   "adresse": "75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump",
+   "lien": "https://dexscreener.com/solana/75di7ccrmezcuwruth5cxhw2pnamhlcrfwhmzfsbpump",
+   "description": "$PYON celebrates Pyon (ぴょん), the world's first northern rockhopper penguin born through artificial insemination. Born in Japan on October 28, 2026, her DNA-confirmed breakthrough represents a historic…",
+   "date": "2026-12-31T05:28:50.599Z"
   },
   {
-   "adresse": "HNMpZFAxbU7syxgJQ3x8wby4WSxN5WfFhHEjCu7gvDpE",
-   "lien": "https://dexscreener.com/solana/hnmpzfaxbu7syxgjq3x8wby4wsxn5wffhhejcu7gvdpe",
-   "description": "Just a bot",
-   "date": "2026-12-29T23:55:02.269Z"
+   "adresse": "AZhnGnEsea1mE3vw5dmC1ki89ewRHwMGdnYMnETRpump",
+   "lien": "https://dexscreener.com/solana/azhngnesea1me3vw5dmc1ki89ewrhwmgdnymnetrpump",
+   "description": "maxine will belong on the solana blockchain forever",
+   "date": "2026-12-31T01:48:32.238Z"
   },
   {
-   "adresse": "7Y7V1a4m2nWK7BMgbka5B4vR1pDvCK7yva3Hnrqkraze",
-   "lien": "https://dexscreener.com/solana/7y7v1a4m2nwk7bmgbka5b4vr1pdvck7yva3hnrqkraze",
-   "description": "The OG dev left. The duck never sold his soul. Now the flock runs Wall Street. 🦆📈 $NASDUCK is back under community leadership, blending Wall Street culture, meme-powered chaos, and diamond-wing energy…",
-   "date": "2026-12-29T22:42:46.922Z"
+   "adresse": "C7g4u9n9vx6RMteZ5HRNacKoC5eG3yo5gCaaW27epump",
+   "lien": "https://dexscreener.com/solana/c7g4u9n9vx6rmtez5hrnackoc5eg3yo5gcaaw27epump",
+   "description": "Hello Titty is a cheeky luxury brand on Solana: the iconic cat-face silhouette with a pink bow and a wink. The Hello Titty CTO is paired with Big Titty Coin and includes 3% rewards.",
+   "date": "2026-12-30T21:41:08.266Z"
   },
   {
-   "adresse": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
-   "lien": "https://dexscreener.com/solana/5b5pruum7fhfehbsakv2y5slxnu8xsg9p6pnhj2kpump",
-   "description": "It started with a design. In December 2026 the UK design register published a little character owned by Baton Corporation, the company behind pumpfun (design no. 6575016). The community found it, and …",
-   "date": "2026-12-29T19:30:06.745Z"
+   "adresse": "CTMV7yXV1mpucM7svPEtmVFBB8g6hqHGVPczmbYrj9Jb",
+   "lien": "https://dexscreener.com/solana/ctmv7yxv1mpucm7svpetmvfbb8g6hqhgvpczmbyrj9jb",
+   "description": "Inspired by Elon Musk's dream of reaching Uranus, $URANUS brings together space exploration, internet culture, and the absurdity of Crypto Twitter. A community-driven Solana memecoin fueled by origina…",
+   "date": "2026-12-30T21:30:59.395Z"
   },
   {
-   "adresse": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
-   "lien": "https://dexscreener.com/solana/6n4ev4euft4e782kjm4kg4d1envjmpczwsa9wiqagrhh",
-   "description": "First pope dog in 200 years",
-   "date": "2026-12-29T16:01:18.066Z"
-  },
-  {
-   "adresse": "BkSTySGLm7QmaPPRWZoghdgAfrrSBjiWULrdb7zzDC2c",
-   "lien": "https://dexscreener.com/solana/bkstysglm7qmapprwzoghdgafrrsbjiwulrdb7zzdc2c",
-   "description": "Dank is internet history. Dank is big! Dank is classic! Send the dank!",
-   "date": "2026-12-29T15:41:47.641Z"
+   "adresse": "H133TpJVPTKeA7AWtvgQ15zKegPBDgGPaGdX94UgJ8sq",
+   "lien": "https://dexscreener.com/solana/h133tpjvptkea7awtvgq15zkegpbdggpagdx94ugj8sq",
+   "description": "Meet Stonky. He's small, he's cyan, and his head is an arrow. It points up. He has never questioned it. Stonky lives on Solana. He was born on StonkFun and is paired with $STONK. A 1% tax on every tra…",
+   "date": "2026-12-30T17:02:14.332Z"
   }
  ]
 }
